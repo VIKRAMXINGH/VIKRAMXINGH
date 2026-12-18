@@ -84,7 +84,7 @@ Hey! I'm **Vikram Singh**, a cybersecurity enthusiast with a background in IT Su
 
 Learn Cybersecurity, Ethical Hacking, TryHackMe, SOC and VAPT with practical tutorials.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([YOUR_LINKEDIN_LINK](https://www.linkedin.com/in/vikram-singh-551606197/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikram-singh-551606197/)
 
 [![YouTube](https://img.shields.io/badge/YouTube-VikramXploit-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@vikram_Xploit)
 
